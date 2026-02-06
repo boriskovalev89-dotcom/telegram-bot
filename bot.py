@@ -3,7 +3,7 @@ import random
 from telegram import Update, ReplyKeyboardMarkup
 from telegram.ext import Application, CommandHandler, MessageHandler, ContextTypes, filters
 
-TOKEN = os.getenv(8370172839:AAFmP2SKvufvDegLKZXwZuczf-jkzNigyKA)
+TOKEN = os.getenv("TOKEN")
 
 HERO = {
     "name": "Тарас Бульба",
